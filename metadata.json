@@ -1,0 +1,7 @@
+{
+  "name": "Upsell-GPT",
+  "description": "A privacy-preserving B2B Sales Enablement Agent powered by 0G Labs dAIOS for script generation and intelligence assetization.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
